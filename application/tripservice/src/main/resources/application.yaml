@@ -1,6 +1,7 @@
 spring:
   application:
     name: tripservice
+    version: 1.0.0
 
 server:
   port: 8080
